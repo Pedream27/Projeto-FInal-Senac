@@ -1,0 +1,195 @@
+:root {
+    --cor-header: #0f4d19; /* Verde-escuro de Ogum */
+    --cor-vermelho-ogum: #6b0a0a; /* Vermelho-escuro profundo */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+}
+
+.pagina-busca {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* =========================================
+   BANNER VERMELHO EXPANDIDO
+========================================= */
+.banner-ogum {
+    width: 100%;
+    background-color: var(--cor-vermelho-ogum);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Altura maior e espaçamento vertical amplo */
+    min-height: 380px;
+    padding: 50px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.simbolo-central {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Logo aumentada com proporção correta */
+.img-ogum {
+    width: 320px;
+    max-width: 90vw;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+/* =========================================
+   SEÇÃO DE PESQUISA & FILTROS
+========================================= */
+.secao-pesquisa {
+    width: 100%;
+    max-width: 900px;
+    padding: 40px 20px 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.filtros-busca {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.btn-filtro {
+    background-color: #f1f1f1;
+    color: #333333;
+    border: 2px solid transparent;
+    padding: 9px 24px;
+    border-radius: 24px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-filtro:hover {
+    background-color: #e2e2e2;
+}
+
+.btn-filtro.ativo {
+    background-color: var(--cor-header);
+    color: #ffffff;
+    border-color: var(--cor-header);
+}
+
+/* Formulário de Busca */
+.busca-container {
+    display: flex;
+    width: 100%;
+    max-width: 720px;
+    gap: 12px;
+}
+
+.input-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    border: 2px solid var(--cor-vermelho-ogum);
+    border-radius: 30px;
+    padding: 8px 20px;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.icone-lupa {
+    margin-right: 10px;
+    font-size: 18px;
+    color: #666666;
+}
+
+.input-wrapper input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #222222;
+    background: transparent;
+}
+
+.btn-buscar {
+    background-color: var(--cor-vermelho-ogum);
+    color: #ffffff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: filter 0.2s ease, transform 0.1s ease;
+}
+
+.btn-buscar:hover {
+    filter: brightness(1.2);
+    transform: scale(1.02);
+}
+
+/* =========================================
+   GRID DE RESULTADOS
+========================================= */
+.resultados-grid {
+    width: 100%;
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.card-resultado {
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.card-resultado:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card-resultado img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+    border: 2px solid var(--cor-vermelho-ogum);
+}
+
+.card-resultado h3 {
+    font-size: 17px;
+    color: #222222;
+    margin-bottom: 6px;
+}
+
+.card-resultado p {
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.35;
+}

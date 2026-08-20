@@ -1,0 +1,195 @@
+:root {
+    --cor-header: #b71c1c; /* Vermelho padrão do cabeçalho */
+    --cor-tema-xango: #b71c1c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+}
+
+/* =========================================
+   ESTRUTURA PRINCIPAL COM LATERAIS
+========================================= */
+.pagina-login {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    min-height: calc(100vh - 70px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    position: relative;
+}
+
+/* Decorações Laterais (Machados) */
+.decoracao-lateral img {
+    width: 380px;
+    max-width: 100%;
+    max-height: 65vh;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 10px rgba(183, 28, 28, 0.15));
+}
+
+.decoracao-lateral img {
+    max-width: 260px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.08));
+}
+
+/* =========================================
+   CONTAINER DO FORMULÁRIO CENTRAL
+========================================= */
+.container-form-login {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.titulo-login {
+    color: var(--cor-tema-xango);
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.icone-perfil {
+    margin-bottom: 24px;
+}
+
+/* Formulário */
+.form-login {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.label-icone {
+    color: var(--cor-tema-xango);
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.campo-grupo input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid var(--cor-tema-xango);
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo-grupo input:focus {
+    box-shadow: 0 0 5px rgba(183, 28, 28, 0.4);
+}
+
+/* Checkbox 'Lembrar de mim' */
+.opcoes-adicionais {
+    display: flex;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.checkbox-lembrar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #333333;
+    cursor: pointer;
+}
+
+.checkbox-lembrar input {
+    accent-color: var(--cor-tema-xango);
+    width: 16px;
+    height: 16px;
+}
+
+/* Botão Entrar */
+.btn-entrar {
+    width: 100%;
+    max-width: 160px;
+    margin: 0 auto 24px auto;
+    padding: 9px 0;
+    border: 2px solid var(--cor-tema-xango);
+    background-color: #ffffff;
+    color: var(--cor-tema-xango);
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-entrar:hover {
+    background-color: var(--cor-tema-xango);
+    color: #ffffff;
+    transform: scale(1.03);
+}
+
+/* Mensagem de Erro */
+.mensagem-erro {
+    color: #b71c1c;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Links Auxiliares */
+.links-auxiliares {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.links-auxiliares .link {
+    color: #444444;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.links-auxiliares .link:hover {
+    color: var(--cor-tema-xango);
+    text-decoration: underline;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+@media (max-width: 900px) {
+    .pagina-login {
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .decoracao-lateral {
+        display: none;
+    }
+}

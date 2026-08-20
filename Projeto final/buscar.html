@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar - Portal Ilê Tech</title>
+
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet" href="/css/buscar.css">
+</head>
+
+<body>
+
+    <main class="pagina-busca">
+        
+        <!-- Faixa Vermelha Expandida com a Logo Maior -->
+        <section class="banner-ogum">
+            <div class="simbolo-central">
+                <img src="/imagens/LOGO.png" alt="Símbolo Ogum Ancestralidade" class="img-ogum">
+            </div>
+        </section>
+
+        <!-- Área de Pesquisa e Filtros -->
+        <section class="secao-pesquisa">
+            
+            <div class="filtros-busca">
+                <button type="button" class="btn-filtro ativo" data-tipo="terreiro">Terreiros</button>
+                <button type="button" class="btn-filtro" data-tipo="artista">Artistas</button>
+                <button type="button" class="btn-filtro" data-tipo="evento">Eventos</button>
+            </div>
+
+            <form id="formBusca" class="busca-container">
+                <div class="input-wrapper">
+                    <span class="icone-lupa">🔍</span>
+                    <input 
+                        type="text" 
+                        id="campoBusca" 
+                        placeholder="Pesquisar terreiros em Pelotas..." 
+                        autocomplete="off"
+                    >
+                </div>
+                <button type="submit" class="btn-buscar">Buscar</button>
+            </form>
+
+            <div id="resultadosContainer" class="resultados-grid"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Scripts -->
+    <script src="/script/autenticacao.js"></script>
+    <script src="/script/header.js"></script>
+    <script src="/script/buscar.js"></script>
+
+</body>
+</html>

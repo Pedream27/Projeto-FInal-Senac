@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Portal Ilê Tech</title>
+
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+
+<body>
+
+    <main class="pagina-login">
+        
+        <!-- Machado Esquerdo Decorativo -->
+        <aside class="decoracao-lateral lateral-esquerda">
+            <img src="/imagens/machadoEsquerdo.png" alt="Machado de Xangô Esquerdo">
+        </aside>
+
+        <!-- Formulário Central de Login -->
+        <section class="container-form-login">
+            
+            <h1 class="titulo-login">Login</h1>
+            
+            <div class="icone-perfil">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="#b71c1c">
+                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                </svg>
+            </div>
+
+            <form id="formLogin" class="form-login">
+                
+                <div class="campo-grupo">
+                    <label for="email" class="label-icone">
+                        <span class="icone">✉</span> E-mail
+                    </label>
+                    <input type="email" id="email" required autocomplete="email">
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="senha" class="label-icone">
+                        <span class="icone">🔒</span> Senha
+                    </label>
+                    <input type="password" id="senha" required autocomplete="current-password">
+                </div>
+
+                <div class="opcoes-adicionais">
+                    <label class="checkbox-lembrar">
+                        <input type="checkbox" id="lembrarDeMim">
+                        <span>Lembrar de mim</span>
+                    </label>
+                </div>
+
+                <p id="mensagemErro" class="mensagem-erro" style="display: none;"></p>
+
+                <button type="submit" class="btn-entrar">ENTRAR</button>
+
+                <div class="links-auxiliares">
+                    <a href="recuperar-senha.html" class="link">Esqueceu a senha?</a>
+                    <a href="cadastro.html" class="link">Cadastre-se</a>
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Machado Direito Decorativo -->
+        <aside class="decoracao-lateral lateral-direita">
+            <img src="/imagens/machadoDireito.png" alt="Machado de Xangô Direito">
+        </aside>
+
+    </main>
+
+    <!-- Scripts -->
+    <script src="/script/autenticacao.js"></script>
+    <script src="/script/header.js"></script>
+    <script src="/script/login.js"></script>
+
+</body>
+</html>

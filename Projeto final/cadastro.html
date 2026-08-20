@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuário</title>
+    <link rel="stylesheet" href="/css/cadastro.css">
+    <link rel="stylesheet" href="/css/header.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="main-content">
+            
+            <div class="form-section">
+                <!-- Títulos -->
+                <div class="form-header">
+                    <h1>Cadastro de Usuario</h1>
+                    <p>Crie sua conta para participar da nossa rede</p>
+                </div>
+
+                <!-- Formulário -->
+                <form id="registroForm">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome">
+                        </div>
+                        <div class="input-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div class="input-group">
+                            <label for="nomeSocial">Nome Social / Nome de Santo</label>
+                            <input type="text" id="nomeSocial" name="nomeSocial">
+                        </div>
+                        <div class="input-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone">
+                        </div>
+                        <div class="input-group">
+                            <label for="senha">Senha</label>
+                            <input type="password" id="senha" name="senha">
+                        </div>
+                        <div class="input-group">
+                            <label for="confirmaSenha">Confirme a senha</label>
+                            <input type="password" id="confirmaSenha" name="confirmaSenha">
+                        </div>
+                    </div>
+
+                    <!-- Sessão Inferior -->
+                    <div class="bottom-section">
+                        <div class="objetivos">
+                            <p class="objetivos-title">Qual seu Objetivo na Plataforma ?</p>
+                            <div class="circles-row">
+                                <div class="circle" data-obj="1">Opção 1</div>
+                                <div class="circle" data-obj="2">Opção 2</div>
+                                <div class="circle" data-obj="3">Opção 3</div>
+                            </div>
+                        </div>
+
+                        <div class="submit-area">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="termos" required>
+                                <label for="termos">Aceito os termos e políticas<br>de privacidade</label>
+                            </div>   
+                            <button type="submit" class="submit-btn">Cadastrar</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Ilustração Lateral -->
+            <div class="illustration-area">
+                <div class="illustration-placeholder">
+                    <img src="/imagens/azul.png" alt="" width="200px">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="/script/autenticacao.js"></script>
+    <script src="/script/header.js"></script>
+    <script src="/script/navegacao.js"></script>
+    <script src="/script/cadastro.js"></script>
+
+</body>
+</html>

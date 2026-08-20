@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+}
+
+/* =========================
+   CONTAINER PRINCIPAL
+========================= */
+
+.pagina {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff;
+}
+
+/* =========================
+   ÁREA DOS EVENTOS
+========================= */
+
+.eventos {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 30px;
+    min-height: calc(100vh - 70px);
+    padding: 30px 40px 40px 40px;
+}
+
+/* =========================
+   TÍTULO
+========================= */
+
+.titulo-area {
+    margin-bottom: 30px;
+}
+
+.titulo-area h1 {
+    color: #ffc928;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.titulo-area p {
+    color: #333333;
+    font-size: 16px;
+}
+
+/* =========================
+   GRID DE EVENTOS
+========================= */
+
+.eventos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 32px 24px;
+    max-width: 680px;
+}
+
+/* =========================
+   CARD DO EVENTO (Centralizado)
+========================= */
+
+.evento {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.evento:hover {
+    transform: translateY(-4px);
+}
+
+.evento-imagem {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #e0e0e0;
+    border: 2px solid #ffc928;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.evento span {
+    color: #d69e00;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.2;
+    max-width: 110px;
+    word-wrap: break-word;
+    margin: 0;
+}
+
+/* 
+   DECORAÇÃO (Espelho)
+ */
+
+.decoracao {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 10px;
+}
+
+.decoracao img {
+    max-width: 100%;
+    max-height: 480px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 850px) {
+    .eventos {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .decoracao {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .eventos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

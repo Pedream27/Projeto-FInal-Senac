@@ -1,0 +1,60 @@
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--cor-header, #FDCF3A); 
+    padding: 10px 35px;
+    box-sizing: border-box;
+    width: 100%;
+}
+/* Logo */
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.header-logo {
+    height: 72px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Navegação e Botões */
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+    font-family: inherit;
+}
+
+.nav-btn:hover {
+    filter: brightness(0.92);
+}
+
+/* Tratamento para nomes longos não quebrarem o layout */
+.usuario-btn {
+    max-width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: default;
+}
