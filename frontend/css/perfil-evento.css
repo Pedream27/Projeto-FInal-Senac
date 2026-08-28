@@ -1,0 +1,55 @@
+:root {
+    /* Cor tema Azul baseada no seu Figma */
+    --cor-tema-perfil: #004a63; 
+    --cor-header: #004a63; /* Força o header a ficar azul se o header.css usar essa variável */
+    --cor-fundo-imagem: #d1c4b2; /* Bege das imagens vazias */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 100%; min-height: 100vh; font-family: Arial, sans-serif; background-color: #ffffff; }
+
+.pagina-detalhe {
+    width: 100%; max-width: 1300px; margin: 0 auto; padding: 40px 20px; min-height: calc(100vh - 70px);
+}
+.detalhe-container {
+    display: grid; grid-template-columns: 250px 1fr 320px; gap: 40px; align-items: start;
+}
+.decoracao-esquerda { display: flex; justify-content: center; padding-top: 20px; }
+.decoracao-esquerda img { width: 100%; max-width: 920px; height: auto; object-fit: contain; }
+
+.info-central { display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+.foto-perfil {
+    width: 160px; height: 160px; border-radius: 50%; background-color: var(--cor-fundo-imagem); margin-bottom: 20px;
+}
+
+/* Aplicando a variável de cor nos textos */
+.titulo-principal { color: var(--cor-tema-perfil); font-size: 32px; font-weight: bold; margin-bottom: 5px; }
+.subtitulo { color: var(--cor-tema-perfil); font-size: 16px; font-weight: normal; margin-bottom: 25px; }
+.descricao-area h3 { color: var(--cor-tema-perfil); font-size: 18px; margin-bottom: 15px; }
+.titulo-galeria { color: var(--cor-tema-perfil); font-size: 22px; margin-bottom: 25px; font-weight: bold; text-align: center;}
+
+.detalhes-extras { margin-bottom: 25px; color: #333; font-size: 15px; line-height: 1.6; }
+.descricao-area { text-align: center; width: 100%; max-width: 500px; }
+.descricao-area p { color: #333333; font-size: 15px; line-height: 1.6; }
+
+/* Estilo do Botão Criar Novo */
+.btn-criar {
+    margin-top: 30px;
+    padding: 10px 30px;
+    background-color: var(--cor-tema-perfil);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.btn-criar:hover { background-color: #00364a; transform: scale(1.03); }
+
+.galeria-direita { display: flex; flex-direction: column; align-items: center; }
+.grid-galeria { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; width: 100%; }
+.foto-item { background-color: var(--cor-fundo-imagem); aspect-ratio: 1 / 1; border-radius: 6px; width: 100%; overflow: hidden; }
+
+/* Responsividade mantida... */
+@media (max-width: 1024px) { .detalhe-container { grid-template-columns: 1fr 300px; gap: 30px; } .decoracao-esquerda { display: none; } }
+@media (max-width: 768px) { .detalhe-container { grid-template-columns: 1fr; } .galeria-direita { margin-top: 40px; width: 100%; max-width: 450px; } }

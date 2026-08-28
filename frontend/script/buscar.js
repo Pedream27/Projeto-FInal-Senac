@@ -6,24 +6,23 @@ document.addEventListener("DOMContentLoaded", () => {
     const formBusca = document.getElementById("formBusca");
     const containerResultados = document.getElementById("resultadosContainer");
 
-    // Mapeamento dos endpoints e rotas da aplicação
     const configTipos = {
-    terreiro: {
-        endpoint: "http://localhost:8080/api/entidades?tipo=ILE_TERREIRO",
-        placeholder: "Pesquisar terreiros em Pelotas...",
-        rotaDetalhe: "terreiro.html?id="
-    },
-    artista: {
-        endpoint: "http://localhost:8080/api/entidades?tipo=ARTISTA",
-        placeholder: "Pesquisar artistas culturais...",
-        rotaDetalhe: "artista.html?id="
-    },
-    evento: {
-        endpoint: "http://localhost:8080/api/eventos",
-        placeholder: "Pesquisar xirês, batuques e eventos...",
-        rotaDetalhe: "evento.html?id="
-    }
-};
+        terreiro: {
+            endpoint: "http://localhost:8080/api/entidades?tipo=ILE_TERREIRO",
+            placeholder: "Pesquisar terreiros em Pelotas...",
+            rotaDetalhe: "perfil-evento.html?tipo=entidade&id="
+        },
+        artista: {
+            endpoint: "http://localhost:8080/api/entidades?tipo=ARTISTA",
+            placeholder: "Pesquisar artistas culturais...",
+            rotaDetalhe: "perfil-evento.html?tipo=entidade&id="
+        },
+        evento: {
+            endpoint: "http://localhost:8080/api/eventos",
+            placeholder: "Pesquisar xirês, batuques e eventos...",
+            rotaDetalhe: "perfil-evento.html?tipo=evento&id="
+        }
+    };
 
     // Alternar abas de filtro
     botoesFiltro.forEach(botao => {
@@ -99,7 +98,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 <p>${subtexto.length > 60 ? subtexto.substring(0, 57) + '...' : subtexto}</p>
             `;
 
+            // Adiciona o evento de clique que vai para a página correta
             card.addEventListener("click", () => {
+                // Junta a rotaDetalhe (ex: "perfil-evento.html?tipo=evento&id=") com o ID do item
                 window.location.href = `${config.rotaDetalhe}${item.id}`;
             });
 

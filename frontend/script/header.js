@@ -4,7 +4,8 @@ document.addEventListener("DOMContentLoaded", function () {
     const header = `
         <header class="app-header">
             <a href="home.html" class="logo-link">
-                <img class="header-logo" src="./imagens/LOGOp.png" alt="Logo Portal Ilê Tech">
+                <img class="header-logo" src="./imagens/LOGOp.png" alt="Logo Pelotas Além do Doce">
+                <span class="logo-texto">PELOTAS ALÉM DO DOCE</span>
             </a>
 
             <nav class="header-nav">

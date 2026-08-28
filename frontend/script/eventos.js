@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             // Pega a primeira foto da lista ou define um fallback se estiver vazia
             const fotoUrl = (evento.fotos && evento.fotos.length > 0) 
                 ? `http://localhost:8080${evento.fotos[0]}` 
-                : ''; // Defina uma imagem padrão se necessário
+                : '/imagens/placeholder.png'; // Substitua pelo caminho de uma imagem padrão sua
 
             card.innerHTML = `
                 <img 
@@ -29,9 +29,12 @@ document.addEventListener("DOMContentLoaded", async () => {
                 <span>${evento.titulo}</span>
             `;
 
+            // === AQUI ESTÁ A CORREÇÃO ===
+            // Redireciona para o novo HTML (perfil-evento.html) passando o ID e o TIPO
             card.addEventListener("click", () => {
-                window.location.href = `evento.html?id=${evento.id}`;
+                window.location.href = `perfil-evento.html?id=${evento.id}&tipo=evento`;
             });
+            // ============================
 
             eventosGrid.appendChild(card);
         });

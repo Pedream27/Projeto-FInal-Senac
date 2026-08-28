@@ -1,0 +1,13 @@
+.logo-link {
+    display: flex;
+    align-items: center; /* Centraliza a imagem e o texto na mesma linha */
+    gap: 15px; /* Espaço entre a imagem e o texto */
+    text-decoration: none; /* Tira o sublinhado do link */
+}
+
+.logo-texto {
+    color: #ffffff; /* Cor do texto (branco no header azul ou escuro no header claro) */
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}

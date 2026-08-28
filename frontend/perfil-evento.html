@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes - Pelotas Além do Doce</title>
+
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet" href="/css/perfil-evento.css">
+</head>
+<body>
+
+    <main class="pagina-detalhe">
+        <section class="detalhe-container">
+            
+            <!-- COLUNA ESQUERDA: Decoração -->
+            <div class="decoracao-esquerda">
+                <img src="/imagens/espelho-i.png" alt="Espelho decorativo">
+            </div>
+
+            <!-- COLUNA CENTRAL: Informações -->
+            <div class="info-central">
+                <div class="foto-perfil" id="fotoPerfilContainer"></div>
+                
+                <h1 class="titulo-principal" id="tituloPagina">Carregando...</h1>
+                <h2 class="subtitulo" id="subtituloPagina"></h2>
+                
+                <!-- Nova div para exibir Data, Horário e Local (inicialmente oculta) -->
+                <div class="detalhes-extras" id="detalhesExtras" style="display: none;">
+                    <p><strong>Data:</strong> <span id="eventoData"></span></p>
+                    <p><strong>Horário:</strong> <span id="eventoHorario"></span></p>
+                    <p><strong>Local:</strong> <span id="eventoLocal"></span></p>
+                </div>
+
+                <div class="descricao-area">
+                    <h3 id="tituloDescricao"></h3>
+                    <p id="textoDescricao"></p>
+                </div>
+
+            <!-- COLUNA DIREITA: Galeria -->
+            <div class="galeria-direita">
+                <h2 class="titulo-galeria">Galeria de fotos</h2>
+                <div class="grid-galeria" id="galeriaGrid"></div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="/script/header.js"></script>
+    <script src="/script/navegacao.js"></script>
+    <script src="/script/autenticacao.js"></script>
+    <script src="/script/carregar-detalhes.js"></script>
+</body>
+</html>
